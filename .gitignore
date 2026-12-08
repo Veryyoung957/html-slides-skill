@@ -1,0 +1,16 @@
+# 自检脚本的截图产出
+shots/
+**/shots/
+
+# 系统 / 编辑器
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Node（本项目脚本零依赖，正常不会出现）
+node_modules/
+
+# 本地预览
+*.local.html
